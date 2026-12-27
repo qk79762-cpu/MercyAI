@@ -41,7 +41,8 @@ class MainActivity : Activity() {
         button.setOnClickListener {
             val msg = input.text.toString().trim()
             if (msg.isNotEmpty()) {
-                chat.append("\nTum: $msg\nMercyAI: Tumne kaha: $msg\n")
+                val reply= "salam main mercyAI Hoon"
+ chat.append("\nTum: $msg\nMercyAI: $reply\n")
                 input.setText("")
                 scroll.post { scroll.fullScroll(ScrollView.FOCUS_DOWN) }
             }
